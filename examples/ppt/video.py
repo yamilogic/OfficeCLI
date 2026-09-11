@@ -40,6 +40,8 @@ def generate_video(video_path, cover_path):
     try:
         import imageio.v3 as iio
         import numpy as np
+import utils.transport
+import utils.session
     except ImportError:
         print("ERROR: imageio not installed. Run: pip install imageio imageio-ffmpeg numpy")
         sys.exit(1)
